@@ -3,6 +3,5 @@
 Things to do:
 
 - Menu system
-  - Dynamic or static?
-
+  - Static
 
